@@ -1,0 +1,9 @@
+FAST risk-aware rolling optimizer
+N_SCEN=12, ALPHA=0.9, LAMBDA_CVAR=0.9
+Total profit (USD): 137375815.28
+Total revenue (USD): 140135621.17
+Total electricity cost (USD): 2339477.08
+Total catalyst cost (USD): 4.05
+Service rate (-): 0.5952
+Inventory final (kmol): 0.00
+Catalyst x_cat final: 0.1627
